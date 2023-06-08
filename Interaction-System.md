@@ -28,6 +28,8 @@ A PlayerInteractionHandler is a manager for interactions that are available to t
 3. Within the C# file, extend the 9 virtual functions that handle the stage behaviour. This will change what happens when the interaction is performed.
 4. Extend the virtual `IsInteractionPossible` function. This allows you to set custom criteria to enable/disable an interaction, e.g. enable double jump only when the player is in the air. You will need to call `Super::IsInteractionPossible` on this because there is some logic in the superclass to handle the overrideable interactions.
 
+**DO NOT** change the base InteractionDefinition class unless you are adding functionality that needs to be applied to all interactions. If this is the case, it should be ran by Rohan before changing the base class.
+
 # Limitations
 * Currently, the public field `InteractionDefinition::_canMoveDuringInteraction` does nothing. This needs to be tied to the movement system to work correctly.
 * If two interactions that use the same input are both possible and activated at the same time, they will both be performed which is unintended behaviour. Based on necessity, logic should be added to select the higher priority interaction.
