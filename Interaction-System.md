@@ -27,3 +27,4 @@ A PlayerInteractionHandler is a manager for interactions that are available to t
 # Limitations
 * Currently, the public field `InteractionDefinition::_canMoveDuringInteraction` does nothing. This needs to be tied to the movement system to work correctly.
 * If two interactions that use the same input are both possible and activated at the same time, they will both be performed which is unintended behaviour. Based on necessity, logic should be added to select the higher priority interaction.
+* An Interactable component may need to be added in the future to interactable GameObjects to be able to manage larger numbers of InteractionZones, potentially allow for self-interactions, and to follow the Single Responsibility Principle.
