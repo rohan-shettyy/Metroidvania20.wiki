@@ -1,5 +1,7 @@
 This page describes the interaction system which will handle player interactions. Firstly the components of the base interaction system as it exists now will be described, followed by information on how to extend the interaction system further in different ways.
 
+![Screenshot 2023-06-07 214721](https://github.com/Cyndakwil/Metroidvania20/assets/35475826/1cf656c7-c434-4e94-8f93-03daaf8dbd9f)
+
 # Base Components
 
 ## InteractionZone
